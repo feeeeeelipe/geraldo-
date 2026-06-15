@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas Criativo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="password-container">
+        <h2><i class="fa-solid fa-shield-halved"></i> Password Generator</h2>
+        
+        <div class="result-container">
+            <span id="password-display">S3nh4_StR0ng!</span>
+            <button id="copy-btn" title="Copiar senha"><i class="fa-regular fa-copy"></i></button>
+        </div>
+
+        <div class="settings">
+            <div class="setting">
+                <label>Comprimento: <span id="length-val">12</span></label>
+                <input type="range" id="length-slider" min="6" max="26" value="12">
+            </div>
+            
+            <div class="setting-grid">
+                <label class="checkbox-field">
+                    <input type="checkbox" id="uppercase" checked>
+                    <span>Maiúsculas (A-Z)</span>
+                </label>
+                <label class="checkbox-field">
+                    <input type="checkbox" id="lowercase" checked>
+                    <span>Minúsculas (a-z)</span>
+                </label>
+                <label class="checkbox-field">
+                    <input type="checkbox" id="numbers" checked>
+                    <span>Números (0-9)</span>
+                </label>
+                <label class="checkbox-field">
+                    <input type="checkbox" id="symbols" checked>
+                    <span>Símbolos (!@#$)</span>
+                </label>
+            </div>
+        </div>
+
+        <button id="generate-btn" class="generate-btn">
+            Gerar Senha Forte <i class="fa-solid fa-arrow-right"></i>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
